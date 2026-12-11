@@ -55,7 +55,6 @@ kotlin {
         languageVersion = org.jetbrains.kotlin.gradle.dsl.KotlinVersion.KOTLIN_2_5
         jvmTarget = JvmTarget.JVM_21
         freeCompilerArgs = listOf("-XXLanguage:+PropertyParamAnnotationDefaultTargetMode")
-        freeCompilerArgs.add("-Xannotation-default-target=param-property")
     }
 }
 
