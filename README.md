@@ -55,7 +55,7 @@ This project is built entirely with **[Kotlin](https://kotlinlang.org/docs/getti
 -   **Target SDK:** **37**
 -   **Minimum SDK:** **29**
 -   **Kotlin Version:** **2.5.0**
--   **Gradle Version:** **9.4.0**
+-   **AGP Version:** **9.5.3**
 -   **Gradle Version:** **9.9.4**
 
 ## ⭐ Stargazers
