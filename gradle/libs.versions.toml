@@ -7,7 +7,6 @@ room = "2.8.5"
 glide = "5.0.10"
 navigation = "2.10.2"
 coroutines = "1.11.0"
-multidex = "2.0.1"
 material = "1.14.0"
 coreKtx = "1.19.1"
 appcompat = "1.8.0"
@@ -24,7 +23,6 @@ androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = 
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
 androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
 androidx-legacy-support-v4 = { group = "androidx.legacy", name = "legacy-support-v4", version.ref = "legacySupportV4" }
-androidx-multidex = { group = "androidx.multidex", name = "multidex", version.ref = "multidex" }
 
 # Testing
 junit = { group = "junit", name = "junit", version.ref = "junit" }
