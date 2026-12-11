@@ -14,7 +14,7 @@ buildscript {
 }
 
 plugins {
-    id("com.google.devtools.ksp") version "2.3.10" apply false
+    id("com.google.devtools.ksp") version "2.3.15" apply false
 }
 
 tasks.register("clean", Delete::class) {
