@@ -61,7 +61,7 @@ kotlin {
 
 val lifeCycleAndLiveDataCompilerAndViewModelKTXVersion by extra("2.11.1")
 val roomVersion by extra("2.8.5")
-val glideVersion by extra("5.0.9")
+val glideVersion by extra("5.0.10")
 val navVersion by extra("2.10.2")
 val coroutineVersion by extra("1.11.0")
 val multidexVersion by extra("2.0.1")
